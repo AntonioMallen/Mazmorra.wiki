@@ -25,8 +25,11 @@ Además de la instalación de este lenguaje deberemos instalar un paquete llamad
 
 En caso de tener dudas o problemas a la hora de realizar la instalación se puede consultar el [aquí](https://www.youtube.com/watch?v=BdfasWYX5nE&ab_channel=AmitThinks).
 
-Además de la instalación de Python, como manera opcional se puede instalar un editor de código, esto nos permitirá cambiar el código de la aplicación con el objetivo de poder modificarla a nuestro gusto.
-Para instalar [Visual Studio Code](https://code.visualstudio.com/download), este es un editor desarrollado por Microsoft, utilizaremos este editor para poder ejecutar el código de la aplicación(en caso de tener dudas [aquí](https://www.youtube.com/watch?v=s47z_qh16j4&ab_channel=ProgramadorNovato) dejo un tutorial para instalarlo en Windows 10).
-
 
 Con estos pasos la instalación para hacer funcionar la Mazmorra están listos.
+
+***
+
+
+Además de la instalación de Python, como manera opcional se puede instalar un editor de código, esto nos permitirá cambiar el código de la aplicación con el objetivo de poder modificarla a nuestro gusto.
+Para instalar [Visual Studio Code](https://code.visualstudio.com/download), este es un editor desarrollado por Microsoft, utilizaremos este editor para poder ejecutar el código de la aplicación(en caso de tener dudas [aquí](https://www.youtube.com/watch?v=s47z_qh16j4&ab_channel=ProgramadorNovato) dejo un tutorial para instalarlo en Windows 10).
