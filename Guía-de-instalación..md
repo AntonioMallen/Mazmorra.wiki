@@ -17,7 +17,8 @@ Marcaremos ambas palometas y le daremos a `Install Now`. Tras esperar un breve e
 
 
 
-Además de la instalación de este lenguaje deberemos instalar un paquete llamado [PyQt6](https://pypi.org/project/PyQt6/) para el correcto funcionamiento de la aplicación, con esto conseguiremos que la mazmorra sea representada visualmente con una interfaz grafica. Para esto deberemos dirigirnos a la consola de nuestro ordenador y utilizar el comando: `pip install pyqt6`
+Además de la instalación de este lenguaje deberemos instalar un paquete llamado [PyQt6](https://pypi.org/project/PyQt6/) para el correcto funcionamiento de la aplicación, con esto conseguiremos que la mazmorra sea representada visualmente con una interfaz grafica. Para esto deberemos dirigirnos a la consola de nuestro ordenador y utilizar el comando: `pip install pyqt6`. Tal que asi:
+
 ![image](https://user-images.githubusercontent.com/95350102/222215226-5651e68e-3b78-4149-80ec-a0b739b0392c.png)
 
 
