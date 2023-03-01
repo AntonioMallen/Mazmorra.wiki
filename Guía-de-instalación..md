@@ -32,6 +32,6 @@ Con estos pasos la instalación para hacer funcionar la Mazmorra están listos.
 
 
 Además de la instalación de Python, como manera opcional se puede instalar un editor de código, esto nos permitirá cambiar el código de la aplicación con el objetivo de poder modificarla a nuestro gusto.
-Para instalar [Visual Studio Code](https://code.visualstudio.com/download), El editor desarrollado por Microsoft, 
+Un ejemplo es [Visual Studio Code](https://code.visualstudio.com/download), este es un editor diseñado por Microsoft muy eficiente y con gran capacidad.
 
-En caso de tener dudas [aquí](https://www.youtube.com/watch?v=s47z_qh16j4&ab_channel=ProgramadorNovato) dejo un tutorial para instalarlo en Windows 10.
+En caso de tener dudas con la instalación de Visual Studio Code dejo [aquí](https://www.youtube.com/watch?v=s47z_qh16j4&ab_channel=ProgramadorNovato) un tutorial para Windows 10.
