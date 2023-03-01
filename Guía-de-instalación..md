@@ -22,11 +22,10 @@ Además de la instalación de este lenguaje deberemos instalar un paquete llamad
 ![image](https://user-images.githubusercontent.com/95350102/222215226-5651e68e-3b78-4149-80ec-a0b739b0392c.png)
 
 
+Con estos pasos la instalación para hacer funcionar la Mazmorra están listos.
+
 
 En caso de tener dudas o problemas a la hora de realizar la instalación se puede consultar el [aquí](https://www.youtube.com/watch?v=BdfasWYX5nE&ab_channel=AmitThinks).
-
-
-Con estos pasos la instalación para hacer funcionar la Mazmorra están listos.
 
 ***
 
