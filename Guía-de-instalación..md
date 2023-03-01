@@ -25,7 +25,7 @@ Además de la instalación de este lenguaje deberemos instalar un paquete llamad
 Con estos pasos la instalación para hacer funcionar la Mazmorra están listos.
 
 
-En caso de tener dudas o problemas a la hora de realizar la instalación se puede consultar el [aquí](https://www.youtube.com/watch?v=BdfasWYX5nE&ab_channel=AmitThinks).
+En caso de tener dudas o problemas a la hora de realizar la instalación se puede consultar [aquí](https://www.youtube.com/watch?v=BdfasWYX5nE&ab_channel=AmitThinks).
 
 ***
 
