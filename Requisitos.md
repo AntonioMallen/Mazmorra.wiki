@@ -1,6 +1,6 @@
 # Requisitos para poder jugar a la mazmorra
 
-En esta pagina se van a intentar explicar los apartados tanto de software como de hardware para poder ejecutar la aplicación Mazmorra, comenzando así por el apartado de software:
+En esta pagina se van a explicar los apartados tanto de software como de hardware para poder ejecutar la aplicación Mazmorra, comenzando así por el apartado de software:
 ***
 ## Software
 Para comenzar, esta aplicación esta diseñada a través de Python, un lenguaje de programación, por lo cual será necesaria su instalación para que la aplicación funcione correctamente, para esto nos dirigimos a la web de [Python](https://www.python.org/downloads/), descargamos la version que mas nos interese según nuestro sistema operativo y procedemos a instalarlo(mas información al final del párrafo). Además de la instalación de este lenguaje deberemos instalar un paquete llamado [PyQt6](https://pypi.org/project/PyQt6/) para el correcto funcionamiento de la aplicación, con esto conseguiremos que la mazmorra sea representada visualmente con una interfaz grafica. Para esto deberemos dirigirnos a la consola de nuestro ordenador y utilizar el comando: `pip install pyqt6`, en caso de tener dudas o problemas a la hora de realizar la instalación se puede consultar el [aquí](https://www.youtube.com/watch?v=BdfasWYX5nE&ab_channel=AmitThinks).
