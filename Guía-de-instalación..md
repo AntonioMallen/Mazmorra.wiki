@@ -11,7 +11,7 @@ Tras esto ejecutamos el `.exe` que se nos acabara de descargar.
 A continuación nos saldrá una ventana emergente como esta:
 ![image](https://user-images.githubusercontent.com/95350102/222213776-b754e2f5-bb7b-45e7-a75e-81736fcecba0.png)
 
-Marcaremos ambas palometas y le daremos a `Install Now`. Tras esperar un breve espacio de tiempo(según el equipo), nos saldrá el siguiente mensaje avisándonos de que ya tenemos Python instalado, entonces podremos cerrar ya la ventana.
+Marcaremos ambas palometas y le daremos a `Install Now`. Tras esperar un breve espacio de tiempo(según el equipo), nos saldrá el siguiente mensaje avisándonos de que ya tenemos Python instalado, entonces se podra cerrar ya la ventana.
 ![image](https://user-images.githubusercontent.com/95350102/222214503-e1881144-b91e-4689-8c06-f11e3481beb0.png)
 
 
