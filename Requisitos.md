@@ -1,5 +1,3 @@
-# Requisitos para poder jugar a la mazmorra
-
 En esta pagina se van a explicar los apartados tanto de software como de hardware para poder ejecutar la aplicación Mazmorra, comenzando así por el apartado de software:
 
 ## Software
