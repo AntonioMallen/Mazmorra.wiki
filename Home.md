@@ -4,4 +4,5 @@ En esta guía se pretende explicar todos los pasos que hay que dar con los requi
 
 * [Requisitos](https://github.com/AntonioMallen/Mazmorra/wiki/Requisitos).
 * [Guía de instalación](https://github.com/AntonioMallen/Mazmorra/wiki/Gu%C3%ADa-de-instalaci%C3%B3n.).
+* [Interfaz](https://github.com/AntonioMallen/Mazmorra/wiki/3.-Interfaz)
 
