@@ -1,4 +1,4 @@
-  * [Home](https://github.com/AntonioMallen/Mazmorra/wiki)
+  * # [Home](https://github.com/AntonioMallen/Mazmorra/wiki)
   * [Requisitos](https://github.com/AntonioMallen/Mazmorra/wiki/1.-Requisitos)
     * [Software](https://github.com/AntonioMallen/Mazmorra/wiki/1.-Requisitos#software)
     * [Hardware](https://github.com/AntonioMallen/Mazmorra/wiki/1.-Requisitos#hardware)
