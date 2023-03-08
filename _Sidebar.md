@@ -6,3 +6,4 @@
   * Interfaz grafica
     * [Interfaz](https://github.com/AntonioMallen/Mazmorra/wiki/3.-Interfaz)
     * [Menus](https://github.com/AntonioMallen/Mazmorra/wiki/4.-Menu)
+  * [Como jugar](https://github.com/AntonioMallen/Mazmorra/wiki/5.-Como-jugar)
